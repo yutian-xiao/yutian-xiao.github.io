@@ -22,8 +22,8 @@ internships:
 
 - name: Ministry of Education of China
   team: Center for Student Services and Development
-  logo: ./assets/img/badges/moe.svg
-  position: Project Lead (Intern)
+  logo: ./assets/img/badges/moe.png
+  position: Project Lead
   date: Mar. 2025 - Aug. 2025
   desc:
     - Led the person-job matching sub-project of the National Talent Supply-Demand Matching Big Data Platform, a key R&amp;D project of the Ministry of Education, heading a team of 6 on the design, development and deployment of job recommendation algorithms.

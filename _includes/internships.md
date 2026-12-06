@@ -9,7 +9,7 @@
   <div class="pub-row">
     <div class="col-sm-3 abbr" style="position: relative;padding-right: 0px;padding-left: 15px;">
       {% if job.logo %}
-      <img src="{{ job.logo }}" style="width: 60px; height: auto; border-radius: 12px;">
+      <img src="{{ job.logo }}" style="width: 60px; height: auto;">
       {% endif %}
     </div>
     <div class="col-sm-9" style="position: relative;padding-right: 15px; padding-left: 20px;">

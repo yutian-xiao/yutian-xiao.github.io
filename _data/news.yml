@@ -1,29 +1,30 @@
 # 新增新闻时，在此列表顶部添加一个 - >- 条目，正文保持缩进。
 # 首页自动展示前 10 条，其余自动折叠，数量自动计算。
-# 日期目前只写到年份，可改成 [Nov. 2026] 这样的具体月份。
 - >-
-  **[2026]** Our paper about *Causal Spatio-Temporal Disentanglement for CTR Prediction* is accepted to **AAAI'27**!
+  **[Nov. 2026]** Our paper about *Causal Spatio-Temporal Disentanglement for CTR Prediction* is accepted to **AAAI'27**!
 - >-
-  **[2026]** Our paper *D2C-Routing* is accepted to **EMNLP'26 Findings**, congrats to Xin!
+  **[Sep. 2026]** Our paper *MARS* is accepted to **TKDE**!
+- >-
+  **[Aug. 2026]** Our paper *D2C-Routing* is accepted to **EMNLP'26 Findings**, congrats to Xin!
 - >-
   **[Jul. 2026]** I joined the *One Model* project at **Meituan** as an algorithm intern.
 - >-
-  **[2026]** Our paper *T-GINEE* is accepted to **ICML'26**, congrats to Dr. Maolin!
+  **[May. 2026]** Our paper *T-GINEE* is accepted to **ICML'26**, congrats to Dr. Maolin!
 - >-
-  **[2026]** Our paper *MARS* is accepted to **TKDE**!
-- >-
-  **[2026]** Our paper *C-HyPOD* is accepted to **WWW'26**!
+  **[Jan. 2026]** Our paper *C-HyPOD* is accepted to **WWW'26**!
 - >-
   **[Oct. 2025]** I started my internship at **Meituan**, working on search ads CTR prediction.
 - >-
-  **[2025]** Our paper *SPARK* is accepted to **CIKM'25**, congrats to Binhao!
+  **[Aug. 2025]** Our paper *SPARK* is accepted to **CIKM'25**, congrats to Binhao!
 - >-
-  **[2025]** Our paper *FindRec* is accepted to **KDD'25**!
+  **[May. 2025]** Our paper *FindRec* is accepted to **KDD'25**!
 - >-
-  **[2025]** Our paper *Hyperbolic Diffusion Recommender Model* is accepted to **WWW'25**!
+  **[Mar. 2025]** I started leading the person-job matching project at the **Ministry of Education of China**.
+- >-
+  **[Jan. 2025]** Our paper *Hyperbolic Diffusion Recommender Model* is accepted to **WWW'25**!
 - >-
   **[Oct. 2024]** I started my internship at **Kuaishou**, working on pre-ranking for short-video recommendation.
 - >-
   **[Sep. 2024]** I started my Ph.D. at **Beihang University**, supervised by Prof. Fuzhen Zhuang.
 - >-
-  **[2024]** Our survey *Multimodal Recommender Systems: A Survey* is accepted to **ACM Computing Surveys**!
+  **[Sep. 2024]** Our survey *Multimodal Recommender Systems: A Survey* is accepted to **ACM Computing Surveys**!
