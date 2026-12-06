@@ -1,0 +1,32 @@
+# 实习经历。desc 每条一行，可以写 HTML（链接、红字等）。
+internships:
+- name: Meituan
+  team: One Model Project
+  logo: ./assets/img/badges/meituan.png
+  position: Algorithm Intern
+  date: Jul. 2026 - Now
+  mentor: Dr. Shiying Ni
+  mentor_link: https://openreview.net/profile?id=~Shiying_Ni1
+  desc:
+    - Building a unified full-candidate ranking model with multi-objective prediction for food-delivery ads.
+
+- name: Meituan
+  team: Search Ads Prediction Group
+  logo: ./assets/img/badges/meituan.png
+  position: Algorithm Intern
+  date: Oct. 2025 - Jul. 2026
+  mentor: Dr. Jia Chen
+  mentor_link: https://openreview.net/profile?id=~Jia_Chen6
+  desc:
+    - Worked on causal spatio-temporal semantic disentanglement for CTR prediction (CSTIL, AAAI'27). <i style="color:#e74d3c">Fully deployed in Meituan Waimai search ads.</i>
+
+- name: Kuaishou
+  team: Pre-Ranking Group
+  logo: ./assets/img/badges/kuaishou.png
+  position: Algorithm Intern
+  date: Oct. 2024 - Oct. 2025
+  mentor: Dr. Chao Feng
+  mentor_link: https://scholar.google.com/citations?user=nwygjckAAAAJ
+  desc:
+    - Worked on multimodal retrieval-augmented CTR prediction for low-activity users (MARS, TKDE). <i style="color:#e74d3c">Fully deployed in Kuaishou.</i>
+    - Worked on set-level dual-model co-training for pre-ranking (DUET). <i style="color:#e74d3c">Fully deployed in Kuaishou and Kuaishou Lite.</i>

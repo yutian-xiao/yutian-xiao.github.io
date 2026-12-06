@@ -21,7 +21,7 @@ I have interned at Meituan and Kuaishou, where several of my works have been ful
 - Other Mentioned Papers
     - **Yutian Xiao**, Meng Yuan, Fuzhen Zhuang, Wei Chen, Shukuan Wang, Shanqi Liu, Chao Feng, Xiang Li, Lantao Hu, Han Li and Zhao Zhang.
     **[DUET: Dual Model Co-Training for Entire Space CTR Prediction](https://arxiv.org/abs/2510.24369)**.
-    *Preprint*
+    *Preprint* · *<i style="color:#e74d3c">Fully deployed in Kuaishou and Kuaishou Lite</i>*
     - Zhongyi Li, Wan Tian, Xiang Xu, **Yutian Xiao**, Yikun Ban, Yijie Peng and Fuzhen Zhuang.
     **[Dual-Channel Robust Group-Relative Policy Optimization via Advantage and Sequence-Weight Estimation](https://arxiv.org/abs/2609.36944)**.
     *Preprint*
@@ -35,13 +35,7 @@ I have interned at Meituan and Kuaishou, where several of my works have been ful
     **[SPARK: Adaptive Low-Rank Knowledge Graph Modeling in Hybrid Geometric Spaces for Recommendation](https://arxiv.org/abs/2509.11094)**.
     *<i style="color:#e74d3c">Accepted at CIKM'25</i>*
 
-## 💻 Internships
-- **Jul. 2026 - Now**: Algorithm Intern at Meituan (<i style="color:#e74d3c">One Model Project</i>).
-    - Building a unified full-candidate ranking model with multi-objective prediction for food-delivery ads.
-- **Oct. 2025 - Jul. 2026**: Algorithm Intern at Meituan, Search Ads Prediction Group.
-    - Worked on causal spatio-temporal semantic disentanglement for CTR prediction; fully deployed in Meituan Waimai search ads (AAAI'27).
-- **Oct. 2024 - Oct. 2025**: Algorithm Intern at Kuaishou, Pre-Ranking Group.
-    - Worked on multimodal retrieval-augmented CTR prediction for low-activity users (MARS, TKDE) and set-level co-training for pre-ranking (DUET); both fully deployed in the Kuaishou app.
+{% include_relative _includes/internships.md %}
 
 ## ✏️ Services
 <!-- 待补充：审稿 / 志愿者经历，例如：
