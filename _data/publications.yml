@@ -1,11 +1,11 @@
-# 每篇论文一个条目。image 目前是文字部分为占位图，可把论文框架图放到 assets/img/covers/ 后改路径。
+# 每篇论文一个条目。image 是论文框架图，放在 assets/img/covers/ 下。
 # ✨ 表示共同一作。
 main:
   - title: "Causal Spatio-Temporal Semantic Disentanglement for CTR Prediction in On-Demand Delivery Services"
     authors: <strong>Yutian Xiao</strong>, Zhao Zhang, Meng Yuan, Wei Chen, Jia Chen, Yifei Rong, et al.
     conference_short: AAAI'27
     conference: The 41st AAAI Conference on Artificial Intelligence <strong>(AAAI'27)</strong>, 2027.
-    image: ./assets/img/covers/CSTSD.svg
+    image: ./assets/img/covers/CSTIL.png
     notes: Deployed in Meituan Waimai search ads
 
   - title: "MARS: Modality-Aligned Retrieval for Sequence Augmented CTR Prediction"
@@ -21,7 +21,7 @@ main:
     conference_short: WWW'26
     conference: Proceedings of the ACM Web Conference 2026 <strong>(WWW'26)</strong>, 2026.
     pdf: https://dl.acm.org/doi/10.1145/3774904.3792553
-    image: ./assets/img/covers/CHyPOD.svg
+    image: ./assets/img/covers/CHyPOD.png
 
   - title: "FindRec: Stein-Guided Entropic Flow for Multi-Modal Sequential Recommendation"
     authors: Maolin Wang✨, <strong>Yutian Xiao✨</strong>, Binhao Wang, Sheng Zhang, Shanshan Ye, Wanyu Wang, Hongzhi Yin, Ruocheng Guo, Zenglin Xu
@@ -49,4 +49,4 @@ main:
     conference_short: TCBB
     conference: IEEE/ACM Transactions on Computational Biology and Bioinformatics <strong>(TCBB)</strong>, 2020.
     pdf: https://dl.acm.org/doi/abs/10.1109/tcbb.2020.3039834
-    image: ./assets/img/covers/EEG.svg
+    image: ./assets/img/covers/EEG.png
