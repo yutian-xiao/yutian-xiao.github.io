@@ -42,3 +42,6 @@ I have interned at Meituan and Kuaishou, where several of my works have been ful
     - The ACM Web Conference (WWW) 2027
 - Journal Reviewer
     - IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
+
+## ♟️ Hobbies
+- **Chess**: Former city champion and provincial runner-up. I represented Jiangxi Province at the 2nd National Mind Sports Games of China.
