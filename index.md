@@ -38,9 +38,7 @@ I have interned at Meituan and Kuaishou, where several of my works have been ful
 {% include_relative _includes/internships.md %}
 
 ## ✏️ Services
-<!-- 待补充：审稿 / 志愿者经历，例如：
-- Reviewer
-    - 2026: KDD, WWW
--->
-- Reviewer
-    - To be updated.
+- Conference Reviewer
+    - The ACM Web Conference (WWW) 2027
+- Journal Reviewer
+    - IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
