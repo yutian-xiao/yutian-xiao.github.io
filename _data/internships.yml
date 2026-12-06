@@ -1,4 +1,4 @@
-# 实习经历。desc 每条一行，可以写 HTML（链接、红字等）。
+# 实习与工作经历，按时间倒序。desc 每条一行，可以写 HTML（链接、红字等）。
 internships:
 - name: Meituan
   team: One Model Project
@@ -39,3 +39,13 @@ internships:
   desc:
     - Worked on multimodal retrieval-augmented CTR prediction for low-activity users (MARS, TKDE). <i style="color:#e74d3c">Fully deployed in Kuaishou.</i>
     - Worked on set-level dual-model co-training for pre-ranking (DUET). <i style="color:#e74d3c">Fully deployed in Kuaishou and Kuaishou Lite.</i>
+
+- name: Meituan
+  logo: ./assets/img/badges/meituan.png
+  position: Business Analyst
+  date: Nov. 2023 - Jul. 2024
+
+- name: Flash Express
+  logo: ./assets/img/badges/flashexpress.png
+  position: Data Analyst
+  date: Aug. 2021 - Jul. 2022

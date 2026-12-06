@@ -1,4 +1,4 @@
-<h2 id="internships" style="margin: 2px 0px 10px;">💻 Internships</h2>
+<h2 id="experience" style="margin: 2px 0px 10px;">💻 Experience</h2>
 
 <div class="education">
 <ol class="bibliography" style="list-style: none; padding-left: 0;">
