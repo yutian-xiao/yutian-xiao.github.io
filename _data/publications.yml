@@ -6,7 +6,7 @@ main:
     conference_short: AAAI'27
     conference: The 41st AAAI Conference on Artificial Intelligence <strong>(AAAI'27)</strong>, 2027.
     image: ./assets/img/covers/CSTIL.png
-    notes: Deployed in Meituan Waimai search ads
+    notes: Fully deployed in Meituan Waimai search ads
 
   - title: "MARS: Modality-Aligned Retrieval for Sequence Augmented CTR Prediction"
     authors: <strong>Yutian Xiao</strong>, Shukuan Wang, Zhao Zhang, Meng Yuan, Wei Chen, Hao Geng, Chenghao Zhang, Yanze Zhang, Shanqi Liu, Chao Feng, Xiang Li, Lantao Hu, Han Li, Fuzhen Zhuang
@@ -14,7 +14,7 @@ main:
     conference: IEEE Transactions on Knowledge and Data Engineering <strong>(TKDE)</strong>, 2026.
     pdf: https://arxiv.org/abs/2509.01184
     image: ./assets/img/covers/MARS.png
-    notes: Deployed in Kuaishou
+    notes: Fully deployed in Kuaishou
 
   - title: "C-HyPOD: Causal Hyperbolic Representation Learning with Prototype Orthogonal Disentanglement for Graph Out-of-Distribution Recommendation"
     authors: Jiahao Liang✨, <strong>Yutian Xiao✨</strong>, Haoran Yang, et al.
