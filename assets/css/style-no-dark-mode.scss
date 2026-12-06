@@ -1,0 +1,85 @@
+---
+---
+
+@import "minimal-light-no-dark-mode";
+
+// News 折叠：默认展示最新 10 条，其余通过 <details> 展开
+.news {
+  margin-bottom: 24px;
+
+  > ul {
+    margin-bottom: 4px;
+  }
+}
+
+.news-more {
+  summary {
+    margin-left: 24px;
+    cursor: pointer;
+    color: #39c;
+    font-size: 0.95rem;
+    user-select: none;
+
+    &:hover {
+      color: #069;
+      text-decoration: underline;
+    }
+  }
+
+  .news-more-hide {
+    display: none;
+  }
+
+  &[open] {
+    .news-more-show {
+      display: none;
+    }
+
+    .news-more-hide {
+      display: inline;
+    }
+  }
+
+  ul {
+    margin: 8px 0 0;
+  }
+}
+
+// Awards：年份、奖项、描述三列对齐，奖项名沿用 News 的强调红色。
+.awards {
+  .award-list {
+    list-style: disc;
+    padding-left: 40px;
+    margin: 0 0 20px;
+  }
+
+  .award-item {
+    margin-bottom: 0.2em;
+  }
+
+  .award-row {
+    display: grid;
+    grid-template-columns: 3.3em minmax(0, 1fr) minmax(0, 1.7fr);
+    column-gap: 0.75em;
+    align-items: baseline;
+  }
+
+  .award-year {
+    color: #222;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .award-title {
+    min-width: 0;
+    color: #e74d3c;
+    font-weight: 600;
+    overflow-wrap: break-word;
+  }
+
+  .award-desc {
+    min-width: 0;
+    color: inherit;
+    overflow-wrap: break-word;
+  }
+}
