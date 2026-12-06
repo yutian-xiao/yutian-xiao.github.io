@@ -20,6 +20,15 @@ internships:
   desc:
     - Worked on causal spatio-temporal semantic disentanglement for CTR prediction (CSTIL, AAAI'27). <i style="color:#e74d3c">Fully deployed in Meituan Waimai search ads.</i>
 
+- name: Ministry of Education of China
+  team: Center for Student Services and Development
+  logo: ./assets/img/badges/moe.svg
+  position: Project Lead (Intern)
+  date: Mar. 2025 - Aug. 2025
+  desc:
+    - Led the person-job matching sub-project of the National Talent Supply-Demand Matching Big Data Platform, a key R&amp;D project of the Ministry of Education, heading a team of 6 on the design, development and deployment of job recommendation algorithms.
+    - <i style="color:#e74d3c">Minister of Education Huai Jinpeng (CAS Academician, former President of Beihang University) and Vice Minister Wang Jiayi visited to review the platform</i> (<a href="https://chesicc.chsi.com.cn/zxgw/gzdt/202504/20250402/2293371720.html" target="_blank" rel="noopener">news report</a>).
+
 - name: Kuaishou
   team: Pre-Ranking Group
   logo: ./assets/img/badges/kuaishou.png
