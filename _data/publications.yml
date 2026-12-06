@@ -43,6 +43,7 @@ main:
     conference: ACM Computing Surveys <strong>(CSUR)</strong>, 2024.
     pdf: https://arxiv.org/abs/2302.03883
     image: ./assets/img/covers/MRS.png
+    notes: Top 1 Survey Journal in Computer Science, IF=26.3
 
   - title: "Predicting Human Intention-Behavior through EEG Signal Analysis Using Multi-Scale CNN"
     authors: Chenxi Huang, <strong>Yutian Xiao</strong>, Gaowei Xu
