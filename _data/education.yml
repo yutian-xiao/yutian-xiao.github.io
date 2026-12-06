@@ -1,16 +1,15 @@
-# logo 目前是文字徽标占位，可把真实校徽放到 assets/img/badges/ 后改路径。
 education:
 - name: Beihang University
-  logo: ./assets/img/badges/buaa.svg
+  logo: ./assets/img/badges/buaa.png
   position: Ph.D. Student in Artificial Intelligence
   date: Sep. 2024 - Now
 
 - name: City University of Hong Kong
-  logo: ./assets/img/badges/cityu.svg
+  logo: ./assets/img/badges/cityu.png
   position: M.S. in Computer Science (Data Science)
   date: Sep. 2022 - Oct. 2023
 
 - name: Xiamen University
-  logo: ./assets/img/badges/xmu.svg
+  logo: ./assets/img/badges/xmu.png
   position: B.Eng. in Software Engineering
   date: Sep. 2017 - Jun. 2021

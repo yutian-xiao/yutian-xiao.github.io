@@ -1,4 +1,4 @@
-# 每篇论文一个条目。image 目前是文字占位图，可把论文框架图放到 assets/img/covers/ 后改路径。
+# 每篇论文一个条目。image 目前是文字部分为占位图，可把论文框架图放到 assets/img/covers/ 后改路径。
 # ✨ 表示共同一作。
 main:
   - title: "Causal Spatio-Temporal Semantic Disentanglement for CTR Prediction in On-Demand Delivery Services"
@@ -13,7 +13,7 @@ main:
     conference_short: TKDE
     conference: IEEE Transactions on Knowledge and Data Engineering <strong>(TKDE)</strong>, 2026.
     pdf: https://arxiv.org/abs/2509.01184
-    image: ./assets/img/covers/MARS.svg
+    image: ./assets/img/covers/MARS.png
     notes: Deployed in Kuaishou
 
   - title: "C-HyPOD: Causal Hyperbolic Representation Learning with Prototype Orthogonal Disentanglement for Graph Out-of-Distribution Recommendation"
@@ -28,21 +28,21 @@ main:
     conference_short: KDD'25
     conference: The 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining <strong>(KDD'25)</strong>, 2025.
     pdf: https://arxiv.org/abs/2507.04651
-    image: ./assets/img/covers/FindRec.svg
+    image: ./assets/img/covers/FindRec.png
 
   - title: "Hyperbolic Diffusion Recommender Model"
     authors: Meng Yuan✨, <strong>Yutian Xiao✨</strong>, Wei Chen, et al.
     conference_short: WWW'25
     conference: Proceedings of the ACM Web Conference 2025 <strong>(WWW'25)</strong>, 2025.
     pdf: https://arxiv.org/abs/2504.01541
-    image: ./assets/img/covers/HDRM.svg
+    image: ./assets/img/covers/HDRM.png
 
   - title: "Multimodal Recommender Systems: A Survey"
     authors: Qidong Liu✨, Jiaxi Hu✨, <strong>Yutian Xiao✨</strong>, Xiangyu Zhao, Jingtong Gao, Wanyu Wang, Qing Li, Jiliang Tang
     conference_short: CSUR
     conference: ACM Computing Surveys <strong>(CSUR)</strong>, 2024.
     pdf: https://arxiv.org/abs/2302.03883
-    image: ./assets/img/covers/MRS.svg
+    image: ./assets/img/covers/MRS.png
 
   - title: "Predicting Human Intention-Behavior through EEG Signal Analysis Using Multi-Scale CNN"
     authors: Chenxi Huang, <strong>Yutian Xiao</strong>, Gaowei Xu
