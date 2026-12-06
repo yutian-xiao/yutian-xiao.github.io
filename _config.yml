@@ -8,12 +8,12 @@ email: xiaoyutian(at)buaa.edu.cn
 # ===== SEO =====
 keywords: Yutian Xiao, 肖煜天, Recommender Systems, CTR Prediction, Multimodal Recommendation, LLM
 description: Yutian Xiao (肖煜天), Ph.D. student at Beihang University, working on recommender systems and LLMs.
-# canonical: https://<你的用户名>.github.io/
+canonical: https://yutian-xiao.github.io/
 
 # ===== 链接（不需要的行直接删掉或注释掉） =====
 google_scholar: https://scholar.google.com/citations?user=LrF9IlEAAAAJ
 # cv_link: assets/files/CV.pdf      # 放一份可公开的英文简历后取消注释
-# github_link: https://github.com/<你的用户名>
+github_link: https://github.com/yutian-xiao
 # linkedin: https://www.linkedin.com/
 # twitter: https://twitter.com/
 
