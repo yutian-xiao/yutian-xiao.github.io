@@ -1,6 +1,8 @@
 # 新增新闻时，在此列表顶部添加一个 - >- 条目，正文保持缩进。
 # 首页自动展示前 10 条，其余自动折叠，数量自动计算。
 - >-
+  **[Dec. 2026]** I received an internship offer from **Kuaishou** through the <strong><i style="color:#e74d3c">🌟"Kuai Star" (快Star) Special Tech Talent Program</i></strong>!
+- >-
   **[Nov. 2026]** Our paper about *Causal Spatio-Temporal Disentanglement for CTR Prediction* is accepted to **AAAI'27**!
 - >-
   **[Sep. 2026]** Our paper *MARS* is accepted to **TKDE**!
